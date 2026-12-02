@@ -8,9 +8,9 @@ Actualización del 26 de noviembre de 2026 basada en la captura facilitada por e
 
 - Starter: web, dominio propio, alojamiento, mantenimiento, SEO, Google Business y Maps, una publicación semanal al conectar la ficha, cinco fichas QR y app con analíticas. Apple Maps y una cuenta de correo con dominio están en progreso.
 - Growth: todo Starter y atención con IA en chat web, mensajes y comentarios de Instagram y Facebook, incluido Messenger. WhatsApp con IA figura en preparación hasta que esté operativo. Las reseñas de 4 y 5 estrellas se responden automáticamente; las de 1 a 3 requieren aprobación. Correo, SMS, cuentas adicionales y la respuesta opcional a reseñas de 1 a 3 sin aprobación están en progreso.
-- Scale: disponible. Incluye publicidad en Instagram y Facebook, 100 USD de inversión al mes y ocho piezas: cuatro vídeos de 30 segundos y cuatro imágenes. TikTok queda para más adelante.
+- Scale: 499 €/mes, con todo Growth. Dania anuncia que los anuncios están en preparación; disponibilidad y condiciones en España pendientes de confirmar. La ficha de España menciona 100 € para anuncios y Dania.ai muestra 100 USD, por lo que la web no compromete una cifra hasta resolver la discrepancia. Las ocho piezas anunciadas se presentan como pendientes. TikTok queda para más adelante.
 
-Las funciones pendientes se separan de las listas disponibles. Scale tiene botón de consulta y se publica como oferta disponible en JSON-LD. Se conservan el dominio propio y el trabajo para mejorar la presencia en asistentes con IA; no se inventan las notas de los asteriscos que la captura no muestra, ni garantías de recomendaciones o posiciones.
+Las funciones pendientes se separan de las listas disponibles. Scale tiene botón de consulta, pero no se marca como oferta disponible en JSON-LD mientras falte confirmar la disponibilidad de anuncios en España. Se conservan el dominio propio y el trabajo para mejorar la presencia en asistentes con IA; no se inventan las notas de los asteriscos que la captura no muestra, ni garantías de recomendaciones o posiciones.
 
 Growth deja de ofrecer treinta publicaciones mensuales, vídeos de quince segundos, Pinterest o TikTok. Las guías y demostraciones existentes siguen siendo recursos orientativos para cada sector, no entregables mensuales de Growth. LinkedIn, X y YouTube tampoco se incorporan a los nuevos paquetes.
 
@@ -39,7 +39,7 @@ python package-src/check.py
 
 Se conservan los verificadores sectoriales, de SEO del sitio, del generador de salones y de los controles de restaurantes. Sus expectativas comerciales se actualizan al nuevo catálogo. El límite de HTML comprimido de restaurantes pasa de 30 a 32 KB al añadir la explicación completa de los nuevos paquetes y las funciones pendientes; el cliente sigue limitado a 5 KB y 2 KB comprimidos.
 
-Comprobación con el navegador integrado de Codex: tarjetas de las 104 páginas a 390 y 1280 píxeles, sin desbordamientos en las tarjetas; una columna en móvil y tres en escritorio. Revisión visual de precios, peluquerías, restaurantes y una sectorial generada. Scale aparece disponible. Las capturas de estas revisiones constan en el chat de trabajo.
+Comprobación con el navegador integrado de Codex: tarjetas de las 104 páginas a 390 y 1280 píxeles, sin desbordamientos en las tarjetas; una columna en móvil y tres en escritorio. Revisión visual de precios, peluquerías, restaurantes y una sectorial generada. La disponibilidad del servicio de anuncios de Scale sigue pendiente de confirmar en España. Las capturas de estas revisiones constan en el chat de trabajo.
 
 ## Publicación
 

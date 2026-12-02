@@ -24,7 +24,8 @@ for page in COMMERCIAL:
     soup=BeautifulSoup((ROOT/page).read_text(encoding='utf8'),'html.parser')
     section=soup.select('[data-packages-version]')
     check(len(section)==1,page,'one server-rendered package section')
-    check(not re.search(r'Scale.{0,80}(?:próximamente|todavía no disponible|no está disponible|próximo lanzamiento)',norm(soup.get_text(' ',strip=True)),re.I),page,'outdated Scale status')
+    check('servicio de anuncios está en preparación' in norm(soup.get_text(' ',strip=True)).lower() or 'anuncios en preparación' in norm(soup.get_text(' ',strip=True)).lower(),page,'Scale ads status missing')
+    check(not re.search(r'100 (?:USD|€) de (?:inversión|anuncios|publicidad).{0,30}(?:incluid|al mes)',norm(soup.get_text(' ',strip=True)),re.I),page,'unconfirmed Scale ad budget')
     check(len(soup.select('h1'))==1,page,'one H1')
     ids=[n['id'] for n in soup.select('[id]')]
     check(len(ids)==len(set(ids)),page,'duplicate IDs')
@@ -56,12 +57,12 @@ for page in COMMERCIAL:
         except Exception as e:errors.append(f'{page}: invalid JSON-LD {e}')
     for entity in graph:
         if entity.get('@type')=='Offer':
-            check(str(entity.get('price')) in ['199','299','499'],page,'obsolete structured offer')
+            check(str(entity.get('price')) in ['199','299'],page,'unconfirmed or obsolete structured offer')
         if entity.get('@type')=='Question':
             answer=entity.get('acceptedAnswer',{}).get('text','')
             check(norm(answer) in norm(soup.get_text(' ',strip=True)),page,'FAQ mismatch: '+entity.get('name',''))
     text=norm(soup.get_text(' ',strip=True))
-    check(not re.search(r'(?<!\d)(?:99|297|497)\s*(?:€|EUR)',text),page,'obsolete visible price')
+    check(not re.search(r'(?<!\d)(?:99|297|497)\s*(?:€|EUR)',unquote(str(soup)),re.I),page,'obsolete price in HTML, metadata, schema or links')
     check(not re.search(r'(?:30 publicaciones|30 contenidos|un contenido al día|formato de vídeo de Growth|30 al mes en 4 redes|Contenido diario, comentarios|inversión publicitaria no está incluida en ningún plan)',text,re.I),page,'retired content quota')
     check(not soup.find(re.compile('none$',re.I)),page,'invalid migrated tag')
     for a in soup.select('a[href]'):
@@ -78,6 +79,16 @@ for page in COMMERCIAL:
             check(dest.find(id=unquote(link.fragment)) is not None,page,'missing fragment '+a['href'])
     report.append({'page':page,'packages':3,'metaDescriptionLength':len(description),'faq':sum(e.get('@type')=='Question' for e in graph)})
 
+# The generator sources and the downloadable budget must not restore the retired offer.
+for pattern in ['sector-pages-src/*.mjs','sector-pages-src/pages.json','landing-src/config/*.json','landing-src/tools/add-sector-directory.mjs','restaurantes-src/src/*.jsx','restaurantes-src/src/faq.json','restaurantes-src/index.html','recursos/cuanto-cuesta-gestion-redes-sociales-espana/ficha-presupuesto.txt']:
+    for path in ROOT.glob(pattern):
+        text_source=unquote(path.read_text(encoding='utf-8-sig'))
+        # add-sector-directory checks for, rather than publishes, the old prices.
+        if path.name=='add-sector-directory.mjs':
+            check('Desde 99 €/mes</b>' not in text_source and 'Desde 297 €/mes</b>' not in text_source,str(path.relative_to(ROOT)),'generator publishes retired price')
+        else:
+            check(not re.search(r'(?<!\d)(?:99|297|497)\s*(?:€|EUR)',text_source,re.I),str(path.relative_to(ROOT)),'retired price in generator or download')
+
 # Supporting pages must not quote the retired tariff either.
 for p in list((ROOT/'recursos').glob('*/index.html'))+list(ROOT.glob('*/index.html')):
     if p.parent.name.endswith('-src'):continue
@@ -93,4 +104,4 @@ output={'commercialPages':len(COMMERCIAL),'sectorPages':100,'checks':report,'err
 (ROOT/'package-src/validation.json').write_text(json.dumps(output,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
 if errors:
     print('\n'.join(errors));raise SystemExit(1)
-print(f'OK: {len(COMMERCIAL)} commercial pages, three packages per page, current prices, pending features, Scale available, coherent FAQ and local links.')
+print(f'OK: {len(COMMERCIAL)} commercial pages, three packages per page, prices, pending Scale ads, coherent FAQ and local links.')

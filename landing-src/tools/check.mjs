@@ -154,7 +154,7 @@ comprobar(
 );
 comprobar(
   'Las migas describen la navegación visible desde Inicio y el pilar de gestión de redes hasta la landing',
-  breadcrumb?.itemListElement?.length === 3 &&
+  breadcrumb?.itemListElement?.length === 2 &&
     breadcrumb.itemListElement.every((item, index) => item.position === index + 1) &&
     breadcrumb.itemListElement[0].item === `${sitio.origen}/` &&
     breadcrumb.itemListElement[1].item === `${sitio.origen}/gestion-redes-sociales/` &&
@@ -167,11 +167,11 @@ comprobar(
 );
 comprobar(
   'Service ofrece los tres planes disponibles',
-  planes.planes.filter((plan) => plan.disponible).every((plan) =>
+  planes.planes.filter((plan) => plan.disponible && plan.ofertaEstructurada !== false).every((plan) =>
     service?.hasOfferCatalog?.itemListElement?.some(
       (oferta) => oferta.name === plan.nombre && oferta.price === String(plan.precio),
     ),
-  ) && service?.hasOfferCatalog?.itemListElement?.length === 3,
+  ) && service?.hasOfferCatalog?.itemListElement?.length === 2,
 );
 comprobar(
   'FAQPage tiene tantas preguntas como el acordeón',

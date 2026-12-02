@@ -43,7 +43,7 @@ for (const path of paths) {
   if (/noindex/i.test(html.match(/<meta name="robots" content="([^"]+)"/)?.[1] ?? '')) {
     errors.push(`${path}: etiqueta noindex`);
   }
-  if (prices.join(',') !== '199,299,499') {
+  if (prices.join(',') !== '199,299') {
     errors.push(`${path}: el Service debe ofrecer Starter y Growth, y Scale; ofrece ${prices.join(',')}`);
   }
   if (['gestion-redes-sociales-restaurantes', 'gestion-redes-sociales-clinicas-dentales', 'gestion-redes-sociales-inmobiliarias', 'gestion-redes-sociales-academias', 'gestion-redes-sociales-comercios', 'gestion-redes-sociales-abogados', 'gestion-redes-sociales-fisioterapia', 'gestion-redes-sociales-veterinarias'].includes(path)) {

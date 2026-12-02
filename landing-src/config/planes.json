@@ -1,8 +1,8 @@
 {
   "moneda": "EUR",
   "periodo": "mes",
-  "version": "2026-11-26",
-  "microcopy": "Precios en euros (EUR). Servicio mensual, sin permanencia. Las condiciones e impuestos aplicables se comunicarán antes de contratar.",
+  "version": "2026-12-02",
+  "microcopy": "Precios para nuevas altas en España, en euros (EUR). Las condiciones de los clientes actuales no cambian. Las condiciones e impuestos aplicables se comunicarán antes de contratar.",
   "planes": [
     {
       "id": "starter",
@@ -66,23 +66,21 @@
       "nombre": "Scale",
       "precio": 499,
       "destacado": false,
-      "etiqueta": "Anuncios y contenido",
-      "descripcion": "Anuncios que traen clientes, con tus redes al día.",
-      "canales": "Anuncios en Instagram y Facebook",
+      "etiqueta": "Anuncios en preparación",
+      "descripcion": "Todo Growth. La puesta en marcha de anuncios de Scale está en preparación; consulta cuándo podrá comenzar en España.",
+      "canales": "Instagram y Facebook: anuncios en preparación",
       "incluye": [
-        "Todo lo incluido en Growth y Starter: web, dominio, alojamiento, mantenimiento, SEO, ficha de Google y vendedor con IA en el chat web, Instagram, Facebook y Messenger. La atención con IA en WhatsApp está en preparación.",
-        "Publicidad gestionada en Instagram y Facebook, con 100 USD de anuncios incluidos cada mes.",
-        "Ocho piezas al mes: cuatro vídeos de 30 segundos y cuatro imágenes, publicadas en tus redes y usadas en tus anuncios.",
-        "Una campaña para tu negocio, en tu zona, para que te escriban por WhatsApp o te llamen.",
-        "Recargas de anuncios cuando quieras.",
-        "Puedes seguir publicando lo que quieras o pedírselo a DANIA.",
-        "Informe de contactos en la app: llamadas, WhatsApp y chat."
+        "Todo lo incluido en Growth y Starter: web, dominio, alojamiento, mantenimiento, SEO, ficha de Google y atención con IA en el chat web, Instagram, Facebook y Messenger. La atención con IA en WhatsApp está en preparación."
       ],
       "pendiente": [
+        "Anuncios gestionados en Instagram y Facebook: Dania indica que están en preparación; disponibilidad y condiciones en España pendientes de confirmar.",
+        "Propuesta de ocho piezas al mes: cuatro vídeos de 30 segundos y cuatro imágenes para redes y anuncios; su puesta en marcha está pendiente de confirmar.",
+        "Una campaña local, recargas de publicidad e informe de contactos en la app: alcance y fecha de activación pendientes de confirmar.",
         "Anuncios en TikTok: más adelante."
       ],
       "boton": "Investigar mi negocio",
-      "disponible": true
+      "disponible": true,
+      "ofertaEstructurada": false
     }
   ]
 }

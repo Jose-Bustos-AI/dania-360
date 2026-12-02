@@ -75,7 +75,7 @@ const services = [
  {icon:MapPin,title:'Google y Maps desde Starter',text:'Ficha analizada y gestionada, con una publicación semanal al conectarla y cinco fichas QR para pedir reseñas.'},
  {icon:MessageCircle,title:'Atención con IA con Growth',text:'Chat web, mensajes y comentarios de Instagram y Facebook. Tú también puedes contestar desde la app.'},
  {icon:Star,title:'Reseñas con reglas claras',text:'Growth contesta las de 4 y 5 estrellas automáticamente. Las de 1 a 3 requieren tu visto bueno previo.'},
- {icon:Sparkles,title:'Scale',text:'Anuncios en Instagram y Facebook con 100 USD de inversión mensual y ocho piezas: cuatro vídeos de 30 segundos y cuatro imágenes.'},
+ {icon:Sparkles,title:'Scale',text:'El servicio de anuncios para Scale está en preparación. Las condiciones y su disponibilidad en España se confirmarán antes de contratar.'},
 ]
 
 // Iconos de WhatsApp y de confirmación como máscaras CSS: el dibujo se define una
@@ -209,7 +209,7 @@ function HowItWorks() {
 }
 
 function Services() {
-  return <section className="section services" id="servicios"><div className="section-heading"><span>Todo conectado</span><h2>Marketing digital para restaurantes: web, redes sociales y Google conectados.</h2><p>Starter cubre web, SEO y Google. Growth añade atención con IA. Scale incluye anuncios y ocho piezas al mes.</p></div><div className="service-grid">{services.map((service, index) => {
+  return <section className="section services" id="servicios"><div className="section-heading"><span>Todo conectado</span><h2>Marketing digital para restaurantes: web, redes sociales y Google conectados.</h2><p>Starter cubre web, SEO y Google. Growth añade atención con IA. Los anuncios y las ocho piezas anunciadas para Scale están en preparación.</p></div><div className="service-grid">{services.map((service, index) => {
     const ServiceIcon = service.icon
     return <article className="reveal" style={{ '--i': index % 3 }} key={service.title}><ServiceIcon /><h3>{service.title}</h3><p>{service.text}</p></article>
   })}</div></section>
