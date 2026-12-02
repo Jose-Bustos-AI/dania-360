@@ -36,9 +36,8 @@ if (markerIndex !== -1 && markerIndex >= footerIndex) {
 html = markerIndex === -1
   ? html.replace(footer, section + footer)
   : html.slice(0, markerIndex) + section + html.slice(footerIndex);
-html = html.replace(
-  '<small>Gestión de redes sociales</small><b>Desde 297 €/mes</b>',
-  '<small>Planes digitales</small><b>Desde 99 €/mes</b>',
-);
+if (/Desde (?:99|297|497)\s*€\/mes/.test(html)) {
+  throw new Error('La portada conserva un precio anterior. Actualiza la oferta antes de guardar.');
+}
 writeFileSync(homePath, html, 'utf8');
 console.log(`Directorio visible de ${sectors.length} sectores añadido a la portada.`);
