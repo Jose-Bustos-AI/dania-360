@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 
 const root = fileURLToPath(new URL('../../', import.meta.url));
 const site = 'https://dania360.com';
+const packageVersion = JSON.parse(readFileSync(resolve(root, 'landing-src/config/planes.json'), 'utf8')).version;
 const joseAuthorId = `${site}/quienes-somos/#jose-antonio-bustos-garcia`;
 const sitemap = readFileSync(resolve(root, 'sitemap.xml'), 'utf8');
 const urls = [...sitemap.matchAll(/<loc>(https:\/\/dania360\.com\/[^<]*)<\/loc>/g)]
@@ -48,7 +49,7 @@ if (!/<h1>Gestión de redes sociales <em>para empresas<\/em><\/h1>/.test(service
   errors.push('/gestion-redes-sociales/: falta el H1 propio de gestión de redes sociales');
 }
 for (const [page, html] of [['/', homepage], ['/precios-gestion-redes-sociales/', pricingPage]]) {
-  if (!html.includes('data-packages-version="2026-11-26"') || !html.includes('data-package="scale"')) errors.push(`${page}: catálogo de planes incompleto`);
+  if (!html.includes(`data-packages-version="${packageVersion}"`) || !html.includes('data-package="scale"')) errors.push(`${page}: catálogo de planes incompleto`);
   const data = [...html.matchAll(/<script\s+type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi)]
     .flatMap(([,json]) => { const value = JSON.parse(json); return value['@graph'] ?? [value]; });
   const offers = data.filter(node => node['@type'] === 'Service').flatMap(node => [node.offers].flat());

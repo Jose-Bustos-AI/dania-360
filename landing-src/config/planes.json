@@ -1,7 +1,7 @@
 {
   "moneda": "EUR",
   "periodo": "mes",
-  "version": "2026-12-02",
+  "version": "2026-12-03",
   "microcopy": "Precios para nuevas altas en España, en euros (EUR). Las condiciones de los clientes actuales no cambian. Las condiciones e impuestos aplicables se comunicarán antes de contratar.",
   "planes": [
     {
@@ -38,11 +38,13 @@
       "precio": 299,
       "destacado": true,
       "etiqueta": "La que recomendamos",
-      "descripcion": "DANIA atiende a tus clientes por tus canales, con IA.",
+      "descripcion": "Una vendedora y setter con IA que atiende consultas, identifica lo que busca cada persona y ayuda a convertir conversaciones en oportunidades para tu negocio.",
       "canales": "Chat de tu web · Instagram · Facebook · Messenger · WhatsApp (en preparación)",
       "incluye": [
         "Todo lo incluido en Starter: web, dominio, alojamiento, mantenimiento, SEO y ficha de Google.",
         "Vendedora y recepcionista con IA en tu web: atiende a tus clientes a cualquier hora, los 365 días. Tú puedes contestar desde la app cuando quieras.",
+        "Cualifica las consultas: pregunta por la necesidad del cliente y recoge la información útil para que puedas continuar la conversación.",
+        "Ayuda a orientar al cliente hacia una reunión, visita o reserva según el proceso y los datos configurados para tu negocio.",
         "Contesta tus mensajes de Instagram a cualquier hora.",
         "Contesta los comentarios de tu Instagram.",
         "Contesta tus mensajes de Facebook a través de Messenger.",
@@ -66,16 +68,17 @@
       "nombre": "Scale",
       "precio": 499,
       "destacado": false,
-      "etiqueta": "Anuncios en preparación",
-      "descripcion": "Todo Growth. La puesta en marcha de anuncios de Scale está en preparación; consulta cuándo podrá comenzar en España.",
-      "canales": "Instagram y Facebook: anuncios en preparación",
+      "etiqueta": "Publicidad para llegar a más clientes",
+      "descripcion": "Publicidad pagada para tu negocio, además de todo Growth. Scale contempla gestión de anuncios y 100 € mensuales de inversión publicitaria; consulta su activación en España.",
+      "canales": "Instagram y Facebook · TikTok más adelante",
       "incluye": [
-        "Todo lo incluido en Growth y Starter: web, dominio, alojamiento, mantenimiento, SEO, ficha de Google y atención con IA en el chat web, Instagram, Facebook y Messenger. La atención con IA en WhatsApp está en preparación."
+        "Todo lo incluido en Growth y Starter: web, dominio, alojamiento, mantenimiento, SEO, ficha de Google y atención con IA en el chat web, Instagram, Facebook y Messenger. La atención con IA en WhatsApp está en preparación.",
+        "Publicidad gestionada en Instagram y Facebook con 100 € mensuales de inversión publicitaria incluidos en la propuesta.",
+        "Puedes aportar presupuesto adicional para ampliar la inversión publicitaria, con el importe y las condiciones acordados antes de activar la campaña.",
+        "Ocho piezas al mes: cuatro vídeos de 30 segundos y cuatro imágenes para tus redes y anuncios.",
+        "Una campaña para tu negocio orientada a generar llamadas o conversaciones por WhatsApp, con informe de contactos en la app."
       ],
       "pendiente": [
-        "Anuncios gestionados en Instagram y Facebook: Dania indica que están en preparación; disponibilidad y condiciones en España pendientes de confirmar.",
-        "Propuesta de ocho piezas al mes: cuatro vídeos de 30 segundos y cuatro imágenes para redes y anuncios; su puesta en marcha está pendiente de confirmar.",
-        "Una campaña local, recargas de publicidad e informe de contactos en la app: alcance y fecha de activación pendientes de confirmar.",
         "Anuncios en TikTok: más adelante."
       ],
       "boton": "Investigar mi negocio",

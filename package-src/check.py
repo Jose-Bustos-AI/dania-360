@@ -25,7 +25,7 @@ for page in COMMERCIAL:
     section=soup.select('[data-packages-version]')
     check(len(section)==1,page,'one server-rendered package section')
     check('servicio de anuncios está en preparación' in norm(soup.get_text(' ',strip=True)).lower() or 'anuncios en preparación' in norm(soup.get_text(' ',strip=True)).lower(),page,'Scale ads status missing')
-    check(not re.search(r'100 (?:USD|€) de (?:inversión|anuncios|publicidad).{0,30}(?:incluid|al mes)',norm(soup.get_text(' ',strip=True)),re.I),page,'unconfirmed Scale ad budget')
+    check('100 € mensuales de inversión publicitaria' in norm(soup.get_text(' ',strip=True)),page,'Scale advertising budget missing')
     check(len(soup.select('h1'))==1,page,'one H1')
     ids=[n['id'] for n in soup.select('[id]')]
     check(len(ids)==len(set(ids)),page,'duplicate IDs')
