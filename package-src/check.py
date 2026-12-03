@@ -24,7 +24,7 @@ for page in COMMERCIAL:
     soup=BeautifulSoup((ROOT/page).read_text(encoding='utf8'),'html.parser')
     section=soup.select('[data-packages-version]')
     check(len(section)==1,page,'one server-rendered package section')
-    check('servicio de anuncios está en preparación' in norm(soup.get_text(' ',strip=True)).lower() or 'anuncios en preparación' in norm(soup.get_text(' ',strip=True)).lower(),page,'Scale ads status missing')
+    check('Dania indica que está terminando los anuncios' in norm(soup.get_text(' ',strip=True)),page,'Scale ads status missing')
     check('100 € mensuales de inversión publicitaria' in norm(soup.get_text(' ',strip=True)),page,'Scale advertising budget missing')
     check(len(soup.select('h1'))==1,page,'one H1')
     ids=[n['id'] for n in soup.select('[id]')]
@@ -32,7 +32,9 @@ for page in COMMERCIAL:
     description=soup.find('meta',attrs={'name':'description'})['content']
     check(description not in descriptions,page,'duplicate meta description with '+descriptions.get(description,''))
     descriptions[description]=page
-    for plan in CATALOGUE['planes']:
+    check(not soup.select('[data-package=starter], [data-package=growth]'),page,'hidden plans rendered')
+    check(len(soup.select('#ejemplo-campana'))==1,page,'campaign example missing')
+    for plan in [p for p in CATALOGUE['planes'] if p['id']=='scale']:
         cards=soup.select('[data-package="'+plan['id']+'"]')
         check(len(cards)==1,page,plan['id']+' card count')
         if len(cards)!=1:continue
@@ -57,7 +59,7 @@ for page in COMMERCIAL:
         except Exception as e:errors.append(f'{page}: invalid JSON-LD {e}')
     for entity in graph:
         if entity.get('@type')=='Offer':
-            check(str(entity.get('price')) in ['199','299'],page,'unconfirmed or obsolete structured offer')
+            check(False,page,'hidden or unconfirmed structured offer')
         if entity.get('@type')=='Question':
             answer=entity.get('acceptedAnswer',{}).get('text','')
             check(norm(answer) in norm(soup.get_text(' ',strip=True)),page,'FAQ mismatch: '+entity.get('name',''))
@@ -104,4 +106,4 @@ output={'commercialPages':len(COMMERCIAL),'sectorPages':100,'checks':report,'err
 (ROOT/'package-src/validation.json').write_text(json.dumps(output,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
 if errors:
     print('\n'.join(errors));raise SystemExit(1)
-print(f'OK: {len(COMMERCIAL)} commercial pages, three packages per page, prices, pending Scale ads, coherent FAQ and local links.')
+print(f'OK: {len(COMMERCIAL)} commercial pages, single Scale package, campaign examples, pending ads, coherent FAQ and local links.')

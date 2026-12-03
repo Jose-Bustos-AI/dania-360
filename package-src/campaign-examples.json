@@ -1,0 +1,418 @@
+{
+  "": [
+    "negocios",
+    "Una empresa anuncia un servicio concreto en la zona donde atiende."
+  ],
+  "gestion-redes-sociales": [
+    "empresas",
+    "Una empresa promociona su servicio principal entre personas de su zona."
+  ],
+  "precios-gestion-redes-sociales": [
+    "negocios",
+    "Un negocio anuncia una oferta concreta entre personas de la zona donde trabaja."
+  ],
+  "gestion-redes-sociales-murcia": [
+    "negocios de Murcia",
+    "Un negocio de Murcia promociona uno de sus servicios en su área de atención."
+  ],
+  "salones-estetica": [
+    "peluquerías",
+    "Una peluquería promociona un servicio de coloración y orienta las consultas hacia la reserva."
+  ],
+  "gestion-redes-sociales-gimnasios": [
+    "gimnasios",
+    "Un gimnasio da a conocer una clase para personas interesadas en entrenar cerca de su centro."
+  ],
+  "gestion-redes-sociales-restaurantes": [
+    "restaurantes",
+    "Un restaurante promociona su menú o una fecha especial a personas próximas al local."
+  ],
+  "gestion-redes-sociales-clinicas-dentales": [
+    "clínicas dentales",
+    "Una clínica explica un tratamiento y facilita una primera consulta informativa."
+  ],
+  "gestion-redes-sociales-inmobiliarias": [
+    "inmobiliarias",
+    "Una inmobiliaria presenta su servicio de valoración a propietarios de la zona donde trabaja."
+  ],
+  "gestion-redes-sociales-academias": [
+    "academias",
+    "Una academia da a conocer un curso y recoge consultas de personas interesadas en matricularse."
+  ],
+  "gestion-redes-sociales-comercios": [
+    "comercios",
+    "Una tienda presenta un producto disponible y orienta a los interesados hacia la tienda o la consulta."
+  ],
+  "gestion-redes-sociales-abogados": [
+    "despachos de abogados",
+    "Un despacho explica una de sus áreas de práctica y facilita una consulta inicial."
+  ],
+  "gestion-redes-sociales-fisioterapia": [
+    "centros de fisioterapia",
+    "Un centro explica uno de sus servicios y facilita información para pedir cita."
+  ],
+  "gestion-redes-sociales-veterinarias": [
+    "clínicas veterinarias",
+    "Una clínica recuerda un servicio preventivo y facilita información para solicitar cita."
+  ],
+  "gestion-redes-sociales-fontaneros": [
+    "fontaneros",
+    "Cambio de grifería en un baño: qué se sustituye, qué se aprovecha y cuánto se tarda en dejarlo listo."
+  ],
+  "gestion-redes-sociales-construccion": [
+    "empresas de construcción",
+    "Estructura terminada en una vivienda unifamiliar: qué ejecutamos y qué fase empieza ahora."
+  ],
+  "gestion-redes-sociales-reformas": [
+    "empresas de reformas",
+    "Antes de elegir azulejo, decide qué te estorba en la cocina y qué quieres conservar."
+  ],
+  "gestion-redes-sociales-electricistas": [
+    "electricistas",
+    "¿Cargar el coche en tu plaza de garaje? Esto es lo que revisamos antes de proponerte un punto de recarga."
+  ],
+  "gestion-redes-sociales-climatizacion": [
+    "empresas de climatización",
+    "Antes del calor: revisa tu equipo de aire acondicionado y pide cita de mantenimiento con tiempo."
+  ],
+  "gestion-redes-sociales-placas-solares": [
+    "instaladores de placas solares",
+    "¿Cuántas placas necesita tu casa? Depende del consumo y del tejado. Te contamos qué miramos en el estudio."
+  ],
+  "gestion-redes-sociales-carpinterias-madera": [
+    "carpinterías de madera",
+    "Armario bajo cubierta inclinada: cómo aprovechamos la altura que pierde un mueble de catálogo."
+  ],
+  "gestion-redes-sociales-carpinterias-metalicas": [
+    "carpinterías metálicas y de aluminio",
+    "Cerramiento de porche con hojas correderas: cómo se abre, cuánto paso deja y qué acabado elegimos."
+  ],
+  "gestion-redes-sociales-cerrajeros": [
+    "cerrajeros",
+    "Cambio de bombín tras una mudanza: por qué conviene hacerlo y qué tipos de cilindro instalamos."
+  ],
+  "gestion-redes-sociales-pintores": [
+    "pintores y empresas de pintura",
+    "Antes de pintar, protegemos suelos y muebles y reparamos grietas. Así queda el salón al terminar."
+  ],
+  "gestion-redes-sociales-arquitectos": [
+    "arquitectos y estudios de arquitectura",
+    "Una entrada también se proyecta: así pensamos el recorrido desde el acceso."
+  ],
+  "gestion-redes-sociales-interioristas": [
+    "interioristas y estudios de diseño de interiores",
+    "Un rincón de trabajo en casa empieza por saber qué más ocurre en esa habitación."
+  ],
+  "gestion-redes-sociales-jardineria": [
+    "empresas de jardinería y paisajismo",
+    "Antes de proponer el mantenimiento de tu comunidad, conocemos sus zonas y cómo se usan."
+  ],
+  "gestion-redes-sociales-piscinas": [
+    "empresas de piscinas",
+    "Una piscina nueva empieza por entender el espacio y el uso que quieres darle."
+  ],
+  "gestion-redes-sociales-empresas-limpieza": [
+    "empresas de limpieza",
+    "Limpieza periódica de oficinas: qué zonas incluye y cómo se acuerda la frecuencia."
+  ],
+  "gestion-redes-sociales-control-plagas": [
+    "empresas de control de plagas",
+    "¿Cómo pedir una valoración? Indica el municipio y si es vivienda, local u otro espacio."
+  ],
+  "gestion-redes-sociales-mudanzas": [
+    "empresas de mudanzas",
+    "Así preparamos el material antes de cada traslado: cajas, protecciones y equipo."
+  ],
+  "gestion-redes-sociales-trasteros-guardamuebles": [
+    "trasteros y guardamuebles",
+    "¿Cabe tu sofá? Envíanos las medidas del mueble más grande y te orientamos."
+  ],
+  "gestion-redes-sociales-administradores-fincas": [
+    "administradores de fincas",
+    "¿Tu comunidad quiere cambiar de administrador? Así preparamos la primera reunión."
+  ],
+  "gestion-redes-sociales-seguridad-alarmas": [
+    "empresas de seguridad y alarmas",
+    "Antes de proponer un sistema, necesitamos saber qué espacio quieres proteger."
+  ],
+  "gestion-redes-sociales-talleres-mecanicos": [
+    "talleres mecánicos",
+    "Antes de las vacaciones: qué conviene revisar en el coche y cómo pedir cita en el taller"
+  ],
+  "gestion-redes-sociales-concesionarios": [
+    "concesionarios de vehículos",
+    "Novedad en exposición: ven a conocerla y pregunta al equipo por versiones y prueba"
+  ],
+  "gestion-redes-sociales-compraventa-coches": [
+    "compraventas de coches de ocasión",
+    "Recién llegado a la exposición: te enseñamos interior, maletero y kilómetros en 15 segundos"
+  ],
+  "gestion-redes-sociales-alquiler-vehiculos": [
+    "empresas de alquiler de vehículos",
+    "¿Vienes de vacaciones? Qué conviene preguntar antes de reservar tu coche de alquiler"
+  ],
+  "gestion-redes-sociales-talleres-tiendas-motos": [
+    "talleres y tiendas de motos",
+    "Puesta a punto antes de la temporada de rutas: cómo pedir cita en el taller"
+  ],
+  "gestion-redes-sociales-centros-neumaticos": [
+    "centros de neumáticos",
+    "Antes del viaje de verano: cómo comprobar tus neumáticos y cuándo pedirnos una revisión"
+  ],
+  "gestion-redes-sociales-chapa-pintura": [
+    "talleres de chapa y pintura",
+    "Del golpe en la aleta al acabado: te contamos en 15 s qué hicimos y cómo pedir valoración"
+  ],
+  "gestion-redes-sociales-detailing": [
+    "centros de detailing y limpieza de vehículos",
+    "Limpieza de tapicerías: qué incluye el servicio y qué necesitamos ver para presupuestar"
+  ],
+  "gestion-redes-sociales-autocaravanas": [
+    "empresas de venta y alquiler de autocaravanas",
+    "Así pasa de salón a dormitorio esta camper: te lo enseñamos en 15 segundos"
+  ],
+  "gestion-redes-sociales-autoescuelas": [
+    "autoescuelas",
+    "Quieres sacarte el carnet B: así funciona la matrícula y qué necesitas traer"
+  ],
+  "gestion-redes-sociales-hoteles": [
+    "hoteles",
+    "Una habitación por dentro: lo que ves en la foto y lo que conviene preguntar antes de elegir fechas."
+  ],
+  "gestion-redes-sociales-casas-rurales": [
+    "casas rurales",
+    "El comedor de la casa preparado para un grupo: así se organiza la mesa en una escapada de fin de semana."
+  ],
+  "gestion-redes-sociales-campings": [
+    "campings",
+    "¿Vienes con caravana? Indícanos las medidas del conjunto y te decimos qué parcela encaja con tus fechas."
+  ],
+  "gestion-redes-sociales-gestion-alojamientos-turisticos": [
+    "empresas de gestión de alojamientos turísticos",
+    "¿Tienes un apartamento turístico y no llegas a todo? Te contamos qué parte de la gestión puedes delegar."
+  ],
+  "gestion-redes-sociales-agencias-viajes": [
+    "agencias de viajes",
+    "¿Tienes fechas flexibles? Dinos desde dónde sales y cuántas noches tienes y te proponemos alternativas."
+  ],
+  "gestion-redes-sociales-guias-turisticos": [
+    "guías turísticos y empresas de visitas guiadas",
+    "¿En qué te fijarías al pasar por esta portada? En la visita te enseñamos lo que suele pasar desapercibido."
+  ],
+  "gestion-redes-sociales-turismo-activo": [
+    "empresas de turismo activo y aventura",
+    "Ruta en kayak para grupos con distinta experiencia: cómo la adaptamos y qué te preguntamos antes."
+  ],
+  "gestion-redes-sociales-parques-ocio": [
+    "parques de ocio y atracciones",
+    "Este fin de semana en el parque: lo que está previsto y dónde consultar horarios antes de venir."
+  ],
+  "gestion-redes-sociales-escuelas-buceo": [
+    "escuelas de buceo",
+    "¿Nunca has buceado? Así es una primera toma de contacto con nuestro equipo antes de entrar al agua."
+  ],
+  "gestion-redes-sociales-alquiler-barcos": [
+    "empresas de alquiler de embarcaciones y excursiones náuticas",
+    "¿Alquiler con patrón o sin patrón? Te explicamos qué necesitas en cada caso antes de pedir fecha."
+  ],
+  "gestion-redes-sociales-cafeterias": [
+    "cafeterías",
+    "Así preparamos un flat white en barra: la leche, la temperatura y la taza en la que lo servimos."
+  ],
+  "gestion-redes-sociales-panaderias": [
+    "panaderías",
+    "Masa madre, harina y horas de fermentación: lo que hay detrás de nuestra hogaza de cada día."
+  ],
+  "gestion-redes-sociales-pastelerias": [
+    "pastelerías y obradores",
+    "Tartas de cumpleaños por encargo: cuéntanos la ocasión, las raciones y la fecha que necesitas."
+  ],
+  "gestion-redes-sociales-heladerias": [
+    "heladerías",
+    "Sabor de la semana: pistacho. Así lo preparamos en el obrador antes de llevarlo a la vitrina."
+  ],
+  "gestion-redes-sociales-catering": [
+    "empresas de catering",
+    "Cóctel de empresa: así organizamos el montaje, el servicio y la recogida en el espacio."
+  ],
+  "gestion-redes-sociales-salones-bodas": [
+    "salones de bodas y celebraciones",
+    "Así queda el salón principal montado para una boda: mesas, pista de baile y zona de cóctel."
+  ],
+  "gestion-redes-sociales-bodegas": [
+    "bodegas y productores de vino",
+    "Vendimia en la parcela de arriba: así seleccionamos la uva antes de que entre en bodega."
+  ],
+  "gestion-redes-sociales-cerveceras-artesanales": [
+    "cerveceras artesanales",
+    "Nueva tirada de nuestra IPA: lúpulos, amargor y por qué esta vez la hicimos más seca."
+  ],
+  "gestion-redes-sociales-almazaras": [
+    "almazaras y marcas de aceite de oliva",
+    "Primeros días de molienda: así llega la aceituna a la almazara y se convierte en aceite."
+  ],
+  "gestion-redes-sociales-food-trucks": [
+    "food trucks",
+    "Este fin de semana estamos en el mercado de la plaza: sábado y domingo de 12:00 a 17:00."
+  ],
+  "gestion-redes-sociales-psicologos": [
+    "centros de psicología",
+    "Cómo es la primera consulta en nuestro centro y qué puedes preguntar antes de reservar"
+  ],
+  "gestion-redes-sociales-nutricionistas": [
+    "nutricionistas y centros de nutrición",
+    "Qué incluye la primera consulta de nutrición y qué conviene preguntar antes de reservar"
+  ],
+  "gestion-redes-sociales-opticas": [
+    "ópticas",
+    "Una montura nueva en tres vistas: de frente, de perfil y en la óptica para que vengas a probártela"
+  ],
+  "gestion-redes-sociales-centros-auditivos": [
+    "centros auditivos",
+    "Conoce nuestro centro auditivo: quién te atiende y cómo pedir cita, con todo el texto en pantalla"
+  ],
+  "gestion-redes-sociales-podologia": [
+    "clínicas de podología",
+    "Primera visita al podólogo: qué preguntar al pedir cita y qué traer el día de la consulta"
+  ],
+  "gestion-redes-sociales-medicina-estetica": [
+    "clínicas de medicina estética",
+    "Así es la primera consulta en nuestra clínica: valoración médica antes de decidir nada"
+  ],
+  "gestion-redes-sociales-residencias-mayores": [
+    "residencias de mayores",
+    "Así es el día a día en nuestra residencia: horarios, espacios comunes y cómo organizar una visita"
+  ],
+  "gestion-redes-sociales-ayuda-domicilio": [
+    "empresas de ayuda a domicilio",
+    "Qué incluye nuestro servicio de ayuda a domicilio y en qué municipios lo prestamos"
+  ],
+  "gestion-redes-sociales-logopedia": [
+    "centros de logopedia",
+    "Logopedia infantil y de adultos: te contamos qué áreas atiende nuestro centro y quién las lleva"
+  ],
+  "gestion-redes-sociales-terapia-ocupacional": [
+    "centros de terapia ocupacional",
+    "Qué es la terapia ocupacional, explicado con actividades cotidianas: vestirse, cocinar o escribir"
+  ],
+  "gestion-redes-sociales-asesorias-gestorias": [
+    "asesorías y gestorías",
+    "¿Empiezas como autónomo? Te contamos qué servicios puedes contratar con el despacho y cómo empezar."
+  ],
+  "gestion-redes-sociales-corredurias-seguros": [
+    "corredurías de seguros",
+    "Conoce a quien te atiende: así trabajamos en la correduría y así puedes escribirnos."
+  ],
+  "gestion-redes-sociales-consultorias-empresariales": [
+    "consultorías empresariales",
+    "Antes del encargo, el contexto: qué preguntamos a una empresa en la primera conversación."
+  ],
+  "gestion-redes-sociales-seleccion-personal": [
+    "empresas de selección de personal",
+    "¿Tu empresa necesita incorporar a alguien? Te explicamos cómo estudiamos un encargo de selección."
+  ],
+  "gestion-redes-sociales-traduccion-interpretacion": [
+    "agencias de traducción e interpretación",
+    "¿Tu web en otro idioma? Antes de traducir, te preguntamos quién la va a leer y dónde se publicará."
+  ],
+  "gestion-redes-sociales-ingenierias": [
+    "ingenierías",
+    "Antes de calcular, entender el uso: así empezamos a estudiar una consulta en la oficina."
+  ],
+  "gestion-redes-sociales-prevencion-riesgos-laborales": [
+    "servicios de prevención de riesgos laborales",
+    "¿Vas a contratar a tu primer trabajador? Te explicamos cómo se consulta nuestro servicio de prevención."
+  ],
+  "gestion-redes-sociales-transporte-logistica": [
+    "empresas de transporte y logística",
+    "¿Necesitas mover mercancía de forma regular? Cuéntanos origen, destino y tipo de carga y te orientamos."
+  ],
+  "gestion-redes-sociales-informatica-soporte-tecnico": [
+    "empresas de informática y soporte técnico",
+    "Soporte puntual o mantenimiento mensual: qué incluye cada modalidad y cómo se contrata."
+  ],
+  "gestion-redes-sociales-imprentas-rotulacion": [
+    "imprentas y empresas de rotulación",
+    "Etiquetas para tu producto: cuéntanos dónde irán pegadas y te recomendamos papel y acabado."
+  ],
+  "gestion-redes-sociales-floristerias": [
+    "floristerías",
+    "Un ramo de temporada en 15 segundos: así lo preparamos en el taller antes de que salga por la puerta"
+  ],
+  "gestion-redes-sociales-joyerias-relojerias": [
+    "joyerías y relojerías",
+    "Una pieza en tres planos: vista general, detalle del acabado y cómo consultarla con nuestro equipo"
+  ],
+  "gestion-redes-sociales-tiendas-muebles": [
+    "tiendas de muebles",
+    "Un sofá de la exposición en 15 segundos: de la vista general al detalle del tejido"
+  ],
+  "gestion-redes-sociales-decoracion-iluminacion": [
+    "tiendas de decoración e iluminación",
+    "La misma lámpara apagada y encendida: así cambia el rincón. Pregúntanos por esta referencia"
+  ],
+  "gestion-redes-sociales-librerias": [
+    "librerías",
+    "La recomendación de la semana: por qué este libro se ha ganado un sitio en nuestra mesa de novedades"
+  ],
+  "gestion-redes-sociales-jugueterias": [
+    "jugueterías",
+    "Qué trae la caja: abrimos este juego de construcción y te enseñamos todas las piezas en 15 segundos"
+  ],
+  "gestion-redes-sociales-ropa-complementos": [
+    "tiendas de ropa y complementos",
+    "Una camisa, tres conjuntos: para la oficina, para el fin de semana y para una cena"
+  ],
+  "gestion-redes-sociales-tiendas-deporte": [
+    "tiendas de deporte",
+    "Zapatillas nuevas para la temporada de carreras: pregúntanos por modelos y tallas en tienda"
+  ],
+  "gestion-redes-sociales-tiendas-mascotas": [
+    "tiendas de mascotas",
+    "Nuevo en tienda: un arnés acolchado en tres tallas. Pregúntanos cuál corresponde a tu perro"
+  ],
+  "gestion-redes-sociales-tiendas-online": [
+    "tiendas online y negocios de comercio electrónico",
+    "Así es la mochila por dentro en 15 segundos. Tienes la ficha del producto en el enlace del perfil"
+  ],
+  "gestion-redes-sociales-organizadores-bodas-eventos": [
+    "organizadores de bodas y eventos",
+    "Tres meses antes de la boda: lo que revisamos con la pareja en la reunión de seguimiento."
+  ],
+  "gestion-redes-sociales-fotografos": [
+    "fotógrafos y estudios de fotografía",
+    "Así preparamos una sesión de producto: luz de ventana, fondo neutro y tres encuadres por pieza."
+  ],
+  "gestion-redes-sociales-productoras-audiovisuales": [
+    "productoras audiovisuales",
+    "Un día de rodaje en 15 segundos: preparación, toma y revisión del plano con el equipo."
+  ],
+  "gestion-redes-sociales-alquiler-material-eventos": [
+    "empresas de alquiler de mobiliario y material para eventos",
+    "Sillas crossback, mesa imperial y menaje en tonos naturales: una composición para inspirarte."
+  ],
+  "gestion-redes-sociales-sonido-iluminacion": [
+    "empresas de sonido e iluminación",
+    "Montaje de sonido para una boda al aire libre: así preparamos la ceremonia y el baile."
+  ],
+  "gestion-redes-sociales-escuelas-danza": [
+    "escuelas de danza",
+    "Nuevo grupo de danza contemporánea para adultos que empiezan desde cero. Pregunta por horarios."
+  ],
+  "gestion-redes-sociales-artes-marciales": [
+    "escuelas de artes marciales",
+    "Así es una clase infantil de judo: saludo, calentamiento, juegos de equilibrio y práctica por parejas."
+  ],
+  "gestion-redes-sociales-clubes-padel": [
+    "clubes de pádel",
+    "Liga interna de otoño: inscripciones por parejas y niveles. Pregunta las condiciones en recepción."
+  ],
+  "gestion-redes-sociales-estudios-tatuajes": [
+    "estudios de tatuajes",
+    "Del boceto a la piel: cómo se adapta un diseño de línea fina a la zona elegida."
+  ],
+  "gestion-redes-sociales-coworking": [
+    "espacios de coworking",
+    "Un día en el espacio: puesto fijo, puesto flexible y dónde preguntar por las condiciones."
+  ]
+}

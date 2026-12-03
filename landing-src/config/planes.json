@@ -1,7 +1,7 @@
 {
   "moneda": "EUR",
   "periodo": "mes",
-  "version": "2026-12-03",
+  "version": "2026-12-03-scale",
   "microcopy": "Precios para nuevas altas en España, en euros (EUR). Las condiciones de los clientes actuales no cambian. Las condiciones e impuestos aplicables se comunicarán antes de contratar.",
   "planes": [
     {
@@ -67,18 +67,22 @@
       "id": "scale",
       "nombre": "Scale",
       "precio": 499,
-      "destacado": false,
+      "destacado": true,
       "etiqueta": "Publicidad para llegar a más clientes",
-      "descripcion": "Publicidad pagada para tu negocio, además de todo Growth. Scale contempla gestión de anuncios y 100 € mensuales de inversión publicitaria; consulta su activación en España.",
+      "descripcion": "Publicidad pagada para atraer a personas interesadas en tu negocio, con web, presencia en Google y un vendedor con IA que atiende consultas. Consulta la activación del servicio en España.",
       "canales": "Instagram y Facebook · TikTok más adelante",
       "incluye": [
-        "Todo lo incluido en Growth y Starter: web, dominio, alojamiento, mantenimiento, SEO, ficha de Google y atención con IA en el chat web, Instagram, Facebook y Messenger. La atención con IA en WhatsApp está en preparación.",
         "Publicidad gestionada en Instagram y Facebook con 100 € mensuales de inversión publicitaria incluidos en la propuesta.",
-        "Puedes aportar presupuesto adicional para ampliar la inversión publicitaria, con el importe y las condiciones acordados antes de activar la campaña.",
-        "Ocho piezas al mes: cuatro vídeos de 30 segundos y cuatro imágenes para tus redes y anuncios.",
-        "Una campaña para tu negocio orientada a generar llamadas o conversaciones por WhatsApp, con informe de contactos en la app."
+        "Ocho piezas creativas al mes, aproximadamente dos por semana: cuatro vídeos de 30 segundos y cuatro imágenes para campañas y redes.",
+        "Puedes aportar presupuesto adicional, con el importe y las condiciones acordados antes de activar la campaña.",
+        "Una campaña para tu negocio orientada a generar llamadas o conversaciones por WhatsApp, con informe de contactos en la app.",
+        "Vendedor con IA para atender y cualificar consultas en tu web, Instagram y Facebook, incluido Messenger. Orienta a las personas hacia el siguiente paso según la información que hayas configurado.",
+        "Página web, dominio, alojamiento y mantenimiento; cambios solicitados a DANIA y mejoras de SEO.",
+        "Ficha de Google Business y Google Maps gestionada, una publicación semanal al conectarla, análisis e informe mensual, y cinco fichas QR para pedir reseñas.",
+        "Conversaciones en la app y respuesta a reseñas de Google: las de 4 y 5 estrellas automáticamente y las de 1 a 3 con visto bueno previo."
       ],
       "pendiente": [
+        "Atención con IA por WhatsApp; correo con dominio y respuestas por correo; SMS; Apple Maps y respuesta automática a reseñas de 1 a 3 estrellas sin revisión.",
         "Anuncios en TikTok: más adelante."
       ],
       "boton": "Investigar mi negocio",
