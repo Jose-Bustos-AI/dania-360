@@ -1,7 +1,7 @@
 {
   "moneda": "EUR",
   "periodo": "mes",
-  "version": "2026-12-02",
+  "version": "2026-12-03-scale",
   "microcopy": "Precios para nuevas altas en España, en euros (EUR). Las condiciones de los clientes actuales no cambian. Las condiciones e impuestos aplicables se comunicarán antes de contratar.",
   "planes": [
     {
@@ -38,11 +38,13 @@
       "precio": 299,
       "destacado": true,
       "etiqueta": "La que recomendamos",
-      "descripcion": "DANIA atiende a tus clientes por tus canales, con IA.",
+      "descripcion": "Una vendedora y setter con IA que atiende consultas, identifica lo que busca cada persona y ayuda a convertir conversaciones en oportunidades para tu negocio.",
       "canales": "Chat de tu web · Instagram · Facebook · Messenger · WhatsApp (en preparación)",
       "incluye": [
         "Todo lo incluido en Starter: web, dominio, alojamiento, mantenimiento, SEO y ficha de Google.",
         "Vendedora y recepcionista con IA en tu web: atiende a tus clientes a cualquier hora, los 365 días. Tú puedes contestar desde la app cuando quieras.",
+        "Cualifica las consultas: pregunta por la necesidad del cliente y recoge la información útil para que puedas continuar la conversación.",
+        "Ayuda a orientar al cliente hacia una reunión, visita o reserva según el proceso y los datos configurados para tu negocio.",
         "Contesta tus mensajes de Instagram a cualquier hora.",
         "Contesta los comentarios de tu Instagram.",
         "Contesta tus mensajes de Facebook a través de Messenger.",
@@ -65,17 +67,22 @@
       "id": "scale",
       "nombre": "Scale",
       "precio": 499,
-      "destacado": false,
-      "etiqueta": "Anuncios en preparación",
-      "descripcion": "Todo Growth. La puesta en marcha de anuncios de Scale está en preparación; consulta cuándo podrá comenzar en España.",
-      "canales": "Instagram y Facebook: anuncios en preparación",
+      "destacado": true,
+      "etiqueta": "Publicidad para llegar a más clientes",
+      "descripcion": "Publicidad pagada para atraer a personas interesadas en tu negocio, con web, presencia en Google y un vendedor con IA que atiende consultas. Consulta la activación del servicio en España.",
+      "canales": "Instagram y Facebook · TikTok más adelante",
       "incluye": [
-        "Todo lo incluido en Growth y Starter: web, dominio, alojamiento, mantenimiento, SEO, ficha de Google y atención con IA en el chat web, Instagram, Facebook y Messenger. La atención con IA en WhatsApp está en preparación."
+        "Publicidad gestionada en Instagram y Facebook con 100 € mensuales de inversión publicitaria incluidos en Scale.",
+        "Ocho piezas creativas al mes, aproximadamente dos por semana: cuatro vídeos de 30 segundos y cuatro imágenes para campañas y redes.",
+        "Puedes añadir presupuesto de hasta 10.000 €, con el importe y las condiciones acordados antes de activar la campaña.",
+        "Una campaña para tu negocio orientada a generar llamadas o conversaciones por WhatsApp, con informe de contactos en la app.",
+        "Vendedor con IA para atender y cualificar consultas en tu web, Instagram y Facebook, incluido Messenger. Orienta a las personas hacia el siguiente paso según la información que hayas configurado.",
+        "Página web, dominio, alojamiento y mantenimiento; cambios solicitados a DANIA y mejoras de SEO.",
+        "Ficha de Google Business y Google Maps gestionada, una publicación semanal al conectarla, análisis e informe mensual, y cinco fichas QR para pedir reseñas.",
+        "Conversaciones en la app y respuesta a reseñas de Google: las de 4 y 5 estrellas automáticamente y las de 1 a 3 con visto bueno previo."
       ],
       "pendiente": [
-        "Anuncios gestionados en Instagram y Facebook: Dania indica que están en preparación; disponibilidad y condiciones en España pendientes de confirmar.",
-        "Propuesta de ocho piezas al mes: cuatro vídeos de 30 segundos y cuatro imágenes para redes y anuncios; su puesta en marcha está pendiente de confirmar.",
-        "Una campaña local, recargas de publicidad e informe de contactos en la app: alcance y fecha de activación pendientes de confirmar.",
+        "Atención con IA por WhatsApp; correo con dominio y respuestas por correo; SMS; Apple Maps y respuesta automática a reseñas de 1 a 3 estrellas sin revisión.",
         "Anuncios en TikTok: más adelante."
       ],
       "boton": "Investigar mi negocio",
