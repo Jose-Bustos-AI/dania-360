@@ -19,8 +19,8 @@ const scriptVersion = version('sectores.js');
 const esc = s => String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const json = value => JSON.stringify(value).replaceAll('<','\\u003c');
 const pathFor = p => `/gestion-redes-sociales-${p.slug}/`;
-const whatsapp = p => `https://wa.me/34631105772?text=${encodeURIComponent(`Hola, quiero una auditoría gratuita de la presencia digital de mi empresa. Sector: ${p.name}. Mi web o perfil es:`)}`;
-const floatWhatsapp = p => `https://wa.me/34631105772?text=${encodeURIComponent(`Hola, vengo de la página de ${p.name.toLowerCase()} de Dania360 y quiero información sobre la gestión de redes sociales para mi negocio.`)}`;
+const whatsapp = p => `https://wa.me/34631105772?text=${encodeURIComponent(p.slug === 'fontaneros' ? 'Hola, quiero atraer clientes para mi fontanería con campañas de publicidad. Mi zona y servicios son:' : `Hola, quiero una auditoría gratuita de la presencia digital de mi empresa. Sector: ${p.name}. Mi web o perfil es:`)}`;
+const floatWhatsapp = p => `https://wa.me/34631105772?text=${encodeURIComponent(p.slug === 'fontaneros' ? 'Hola, quiero información sobre campañas de publicidad para fontaneros y atraer clientes a mi negocio.' : `Hola, vengo de la página de ${p.name.toLowerCase()} de Dania360 y quiero información sobre la gestión de redes sociales para mi negocio.`)}`;
 const waIcon = `<svg class="wa-icon" viewBox="0 0 32 32" width="22" height="22" aria-hidden="true" focusable="false"><use href="#wa-glyph"/></svg>`;
 const waSprite = `<svg class="sx-sprite" aria-hidden="true" focusable="false"><symbol id="wa-glyph" viewBox="0 0 32 32"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.7l-.4-.2-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5 9.9 9.9 5.2 16 5.2s11 4.7 11 10.6-4.9 10.6-11 10.6zm6-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.4-.5-2.6-1.6-1-.8-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.7 1.2 3.1 1.4 3.4c.2.2 2.3 3.5 5.6 4.9.8.3 1.4.5 1.9.7.8.2 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></symbol></svg>`;
 const listEs = items => items.length > 1 ? `${items.slice(0,-1).join(', ')} y ${items.at(-1)}` : items[0];
@@ -41,7 +41,7 @@ function offer(p) { return renderPackages({context:p.name.toLowerCase()}); }
 function scoreboard() {
   const item = (value, unit, label, detail) => `<div class="score__item tilt"><p class="score__num"><strong data-count="${value}">${value}</strong>${unit ? `<small>${unit}</small>` : ''}</p><p class="score__label">${label}</p><p>${detail}</p></div>`;
   return `<section class="score" aria-labelledby="score-title"><h2 class="score__title" id="score-title">Publicidad y atención comercial</h2><div class="score__grid">${[
-    item(100, '€', 'inversión publicitaria mensual prevista', 'Presupuesto incluido en la propuesta de Scale.'),
+    item(100, '€', 'para publicidad cada mes', 'Ya incluidos en Scale. Puedes acordar una inversión adicional.'),
     item(8, '', 'piezas creativas al mes', 'Cuatro vídeos y cuatro imágenes para tus campañas.'),
     item(2, '', 'piezas por semana aproximadamente', 'Para comunicar tus servicios o productos.'),
     item(scale.precio, '€/mes', 'cuota de Scale', 'Web, presencia en Google y atención con IA.'),
@@ -93,7 +93,7 @@ for (const p of pages) {
     ? `<p class="lead">${esc(p.lead)}</p><p class="price-line"><a href="#scale"><strong>Scale · 499 €/mes</strong></a> · Publicidad, web y vendedor con IA</p>`
     : `<p class="promise">${esc(p.promise)}</p><p class="lead">${esc(p.lead)}</p>`;
   const body = `<nav class="breadcrumb" aria-label="Ruta de navegación"><a href="/">Inicio</a><span aria-hidden="true">/</span><a href="/gestion-redes-sociales/">Gestión de redes sociales</a><span aria-hidden="true">/</span><span aria-current="page">${esc(p.name)}</span></nav>
-<section class="hero"><div><p class="kicker">${esc(p.eyebrow)}</p><h1>${esc(p.h1)}</h1>${heroOffer}<div class="actions"><a class="button" href="${whatsapp(p)}" data-cta="${p.slug}-hero">${waIcon}Pide tu auditoría gratis →</a><a class="button secondary" href="#ejemplo">${esc(p.heroExampleLabel ?? "Ver un ejemplo")}</a></div>${p.heroExampleLabel ? "" : priceLine}</div><figure><img src="${path}ilustracion.svg" width="640" height="480" alt="${esc(p.artAlt)}" fetchpriority="high"/>${heroCard(p)}<figcaption>${esc(p.artCaption)}</figcaption></figure></section>
+<section class="hero"><div><p class="kicker">${esc(p.eyebrow)}</p><h1>${esc(p.h1)}</h1>${heroOffer}<div class="actions"><a class="button" href="${whatsapp(p)}" data-cta="${p.slug}-hero">${waIcon}${p.slug === 'fontaneros' ? 'Quiero atraer clientes' : 'Pide tu auditoría gratis →'}</a><a class="button secondary" href="#ejemplo">${esc(p.heroExampleLabel ?? "Ver un ejemplo")}</a></div>${p.heroExampleLabel ? "" : priceLine}</div><figure><img src="${path}ilustracion.svg" width="640" height="480" alt="${esc(p.artAlt)}" fetchpriority="high"/>${heroCard(p)}<figcaption>${esc(p.artCaption)}</figcaption></figure></section>
 ${scoreboard()}
 <div class="sector-body">${content}</div>
 <section class="download" aria-labelledby="ficha-title"><div><p class="kicker">Un recurso para empezar</p><h2 id="ficha-title">${esc(p.resourceTitle)}</h2><p>${esc(resource.description)}</p></div><a class="button secondary" href="${path}ficha-editorial.txt" download>${esc(resource.linkLabel)}</a></section>
